@@ -1,4 +1,4 @@
 experiment_name,model_name,training_status,total_params,gmacs,gflops,model_size_mb,avg_latency_ms,psnr,ssim,mae,mse
 unet_baseline,unet,NOT TRAINED,963795,4.124,8.2481,3.6766,150.372,NOT TRAINED,NOT TRAINED,NOT TRAINED,NOT TRAINED
 ca_unet_baseline,ca_unet,NOT TRAINED,970197,4.1241,8.2481,3.701,162.034,NOT TRAINED,NOT TRAINED,NOT TRAINED,NOT TRAINED
-mcga_net_full,mcga_net,NOT TRAINED,427088,1.5212,3.0424,1.6292,262.035,NOT TRAINED,NOT TRAINED,NOT TRAINED,NOT TRAINED
+mcga_net_full,mcga_net,TRAINED & EVALUATED,427088,1.5212,3.0424,1.6292,262.035,27.2612,0.9468,0.034782,0.002678
