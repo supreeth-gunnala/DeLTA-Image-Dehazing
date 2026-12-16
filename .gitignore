@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Datasets
+data/raw/
+data/processed/
+RESIDE-6K/
+Haze1k/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Checkpoints
+**/checkpoints/
+*.backup*

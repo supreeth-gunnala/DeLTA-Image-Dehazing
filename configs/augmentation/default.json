@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "crop_size": 256,
+  "horizontal_flip_prob": 0.5,
+  "vertical_flip_prob": 0.2,
+  "rot90_prob": 0.25,
+  "resized_crop_prob": 0.2,
+  "resized_crop_scale": [0.8, 1.0],
+  "brightness_prob": 0.2,
+  "brightness_range": [0.95, 1.05],
+  "contrast_prob": 0.2,
+  "contrast_range": [0.95, 1.05],
+  "saturation_prob": 0.2,
+  "saturation_range": [0.95, 1.05],
+  "color_jitter_prob": 0.15,
+  "color_jitter_range": [0.97, 1.03],
+  "gaussian_noise_prob": 0.0,
+  "gaussian_noise_std": 0.01,
+  "gaussian_blur_prob": 0.0,
+  "gaussian_blur_radius": [0.3, 0.8]
+}

@@ -1,0 +1,103 @@
+{
+  "reside_root": "RESIDE-6K",
+  "haze1k_root": "data\\raw\\Haze1k",
+  "reside6k": {
+    "train": {
+      "hazy": 6000,
+      "clear": 6000,
+      "matched": 6000,
+      "missing_clear": 0,
+      "missing_hazy": 0
+    },
+    "test": {
+      "hazy": 1000,
+      "clear": 1000,
+      "matched": 1000,
+      "missing_clear": 0,
+      "missing_hazy": 0
+    },
+    "split_verification": {
+      "train_count": 5400,
+      "val_count": 600,
+      "test_count": 1000,
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0,
+      "all_files_verified": true
+    }
+  },
+  "haze1k": {
+    "Haze1k_thin": {
+      "train": {
+        "hazy": 320,
+        "clear": 320,
+        "matched": 320,
+        "missing_clear": [],
+        "missing_hazy": []
+      },
+      "val": {
+        "hazy": 35,
+        "clear": 35,
+        "matched": 35,
+        "missing_clear": [],
+        "missing_hazy": []
+      },
+      "test": {
+        "hazy": 45,
+        "clear": 45,
+        "matched": 45,
+        "missing_clear": [],
+        "missing_hazy": []
+      }
+    },
+    "Haze1k_moderate": {
+      "train": {
+        "hazy": 320,
+        "clear": 318,
+        "matched": 318,
+        "missing_clear": [
+          "265.png",
+          "271.png"
+        ],
+        "missing_hazy": []
+      },
+      "val": {
+        "hazy": 35,
+        "clear": 35,
+        "matched": 35,
+        "missing_clear": [],
+        "missing_hazy": []
+      },
+      "test": {
+        "hazy": 45,
+        "clear": 45,
+        "matched": 45,
+        "missing_clear": [],
+        "missing_hazy": []
+      }
+    },
+    "Haze1k_thick": {
+      "train": {
+        "hazy": 320,
+        "clear": 320,
+        "matched": 320,
+        "missing_clear": [],
+        "missing_hazy": []
+      },
+      "val": {
+        "hazy": 35,
+        "clear": 35,
+        "matched": 35,
+        "missing_clear": [],
+        "missing_hazy": []
+      },
+      "test": {
+        "hazy": 45,
+        "clear": 45,
+        "matched": 45,
+        "missing_clear": [],
+        "missing_hazy": []
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "mcga_net_colab": {
+    "experiment_id": "mcga_net_colab",
+    "config_path": "custom_config.json",
+    "status": "completed",
+    "start_time": "2026-12-14T17:30:50.760133+00:00",
+    "end_time": "2026-12-14T17:55:48.842038+00:00",
+    "checkpoint_path": "/content/drive/MyDrive/DeLTA/outputs/colab_mcga_net/checkpoints/best_model.pth",
+    "eval_status": "pending",
+    "seed": 42,
+    "trainable_params": 427088,
+    "hardware": "Tesla T4",
+    "metrics": {
+      "epoch": 100,
+      "train_loss": 0.044897479568090704,
+      "train_time_sec": 134.59477365200019,
+      "throughput_imgs_per_sec": 40.120428553651735,
+      "val_loss": 0.05201847605407238,
+      "val_psnr": 28.148097534179687,
+      "val_ssim": 0.9175873871644338,
+      "val_mse": 0.002271317814011127,
+      "val_time_sec": 14.482760142000188,
+      "lr": 6.25e-06,
+      "best_val_psnr": 28.314331855773926,
+      "best_val_ssim": 0.9208280130227406,
+      "is_best": false
+    },
+    "error": null
+  }
+}

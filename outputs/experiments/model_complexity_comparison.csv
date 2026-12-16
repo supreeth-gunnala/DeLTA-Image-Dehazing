@@ -1,0 +1,9 @@
+experiment_name,model_name,device,total_params,trainable_params,model_size_mb,macs,gmacs,flops,gflops,avg_latency_ms,peak_memory_mb,warmup_runs,timed_runs,ops_convention
+unet_baseline,unet,cpu,963795,963795,3.6766,4124049408,4.124,8248098816,8.2481,150.372,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+ca_unet_baseline,ca_unet,cpu,970197,970197,3.701,4124055200,4.1241,8248110400,8.2481,162.034,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+mcga_net_full,mcga_net,cpu,427088,427088,1.6292,1521199040,1.5212,3042398080,3.0424,262.035,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+ablation_no_cues,mcga_net,cpu,418160,418160,1.5952,1290512320,1.2905,2581024640,2.581,233.762,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+ablation_no_multiscale,mcga_net,cpu,1175603,1175603,4.4846,4380205056,4.3802,8760410112,8.7604,278.647,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+ablation_no_global_context,mcga_net,cpu,384304,384304,1.466,1512507328,1.5125,3025014656,3.025,248.26,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+ablation_no_gated_skips,mcga_net,cpu,395888,395888,1.5102,1340843968,1.3408,2681687936,2.6817,230.888,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
+ablation_no_residual_output,mcga_net,cpu,427088,427088,1.6292,1521199040,1.5212,3042398080,3.0424,255.067,N/A (CPU),3,10,Conv2d/Conv1d/Linear multiply-accumulate ops; FLOPs = 2 * MACs
