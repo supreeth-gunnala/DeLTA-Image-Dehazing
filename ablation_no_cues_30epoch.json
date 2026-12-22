@@ -1,0 +1,83 @@
+{
+  "experiment_name": "ablation_no_cues",
+  "seed": 42,
+  "device": "auto",
+  "mixed_precision": true,
+  "data": {
+    "reside_root": "RESIDE-6K",
+    "haze1k_root": "data/raw/Haze1k",
+    "split_manifest": "outputs/experiments/splits/reside6k_split_seed42.json",
+    "split_seed": 42,
+    "val_ratio": 0.1,
+    "crop_size": 256,
+    "horizontal_flip_prob": 0.5,
+    "vertical_flip_prob": 0.0,
+    "batch_size": 4,
+    "num_workers": 0
+  },
+  "model": {
+    "name": "mcga_net",
+    "in_channels": 3,
+    "channels": [
+      24,
+      40,
+      64,
+      96,
+      128
+    ],
+    "cue_channels": 16,
+    "use_haze_cues": false,
+    "use_multiscale_blocks": true,
+    "use_global_context": true,
+    "use_gated_skips": true,
+    "use_residual_output": true
+  },
+  "loss": {
+    "charbonnier_weight": 1.0,
+    "ssim_weight": 0.2,
+    "edge_weight": 0.05,
+    "charbonnier_eps": 0.001
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ]
+  },
+  "scheduler": {
+    "name": "ReduceLROnPlateau",
+    "monitor": "val_psnr",
+    "mode": "max",
+    "factor": 0.5,
+    "patience": 5,
+    "min_lr": 1e-06
+  },
+  "training": {
+    "epochs": 30,
+    "grad_clip_norm": 1.0,
+    "early_stopping_patience": 15
+  },
+  "evaluation": {
+    "num_visual_samples": 10,
+    "haze1k_subsets": [
+      "Haze1k_thin",
+      "Haze1k_moderate",
+      "Haze1k_thick"
+    ]
+  },
+  "paths": {
+    "checkpoints_dir": "outputs/experiments/runs/ablation_no_cues/checkpoints",
+    "best_checkpoint": "outputs/experiments/runs/ablation_no_cues/checkpoints/best_model.pth",
+    "latest_checkpoint": "outputs/experiments/runs/ablation_no_cues/checkpoints/latest_checkpoint.pth",
+    "logs_dir": "outputs/experiments/runs/ablation_no_cues/logs",
+    "history_csv": "outputs/experiments/runs/ablation_no_cues/logs/training_history.csv",
+    "metrics_dir": "outputs/experiments/runs/ablation_no_cues/metrics",
+    "graphs_dir": "outputs/experiments/runs/ablation_no_cues/graphs",
+    "predictions_dir": "outputs/experiments/runs/ablation_no_cues/predictions",
+    "reports_dir": "outputs/experiments/runs/ablation_no_cues/reports",
+    "evaluation_report": "outputs/experiments/runs/ablation_no_cues/reports/evaluation_summary.txt"
+  }
+}

@@ -1,0 +1,24 @@
+Epoch 001/030 | train_loss=0.12017 | val_loss=0.10326 | PSNR=22.467 dB | SSIM=0.8531 | MSE=0.010249 | lr=1.00e-04 | 514.5s [BEST]
+Epoch 002/030 | train_loss=0.10576 | val_loss=0.11832 | PSNR=21.615 dB | SSIM=0.8454 | MSE=0.014932 | lr=1.00e-04 | 165.7s
+Epoch 003/030 | train_loss=0.10031 | val_loss=0.10336 | PSNR=22.394 dB | SSIM=0.8594 | MSE=0.010279 | lr=1.00e-04 | 161.4s
+Epoch 004/030 | train_loss=0.09572 | val_loss=0.08771 | PSNR=24.103 dB | SSIM=0.8732 | MSE=0.007627 | lr=1.00e-04 | 160.9s [BEST]
+Epoch 005/030 | train_loss=0.09235 | val_loss=0.09230 | PSNR=23.511 dB | SSIM=0.8645 | MSE=0.008471 | lr=1.00e-04 | 161.4s
+Epoch 006/030 | train_loss=0.08950 | val_loss=0.08440 | PSNR=24.299 dB | SSIM=0.8759 | MSE=0.007046 | lr=1.00e-04 | 160.3s [BEST]
+Epoch 007/030 | train_loss=0.08715 | val_loss=0.08745 | PSNR=23.942 dB | SSIM=0.8702 | MSE=0.007122 | lr=1.00e-04 | 161.0s
+Epoch 008/030 | train_loss=0.08590 | val_loss=0.08954 | PSNR=24.008 dB | SSIM=0.8599 | MSE=0.007149 | lr=1.00e-04 | 160.4s
+Epoch 009/030 | train_loss=0.08468 | val_loss=0.08182 | PSNR=24.609 dB | SSIM=0.8802 | MSE=0.006679 | lr=1.00e-04 | 161.2s [BEST]
+Epoch 010/030 | train_loss=0.08217 | val_loss=0.08017 | PSNR=24.737 dB | SSIM=0.8800 | MSE=0.005905 | lr=1.00e-04 | 160.8s [BEST]
+Epoch 011/030 | train_loss=0.08146 | val_loss=0.07659 | PSNR=25.094 dB | SSIM=0.8833 | MSE=0.005416 | lr=1.00e-04 | 160.6s [BEST]
+Epoch 012/030 | train_loss=0.08013 | val_loss=0.07618 | PSNR=25.096 dB | SSIM=0.8844 | MSE=0.005532 | lr=1.00e-04 | 161.3s [BEST]
+Epoch 013/030 | train_loss=0.07964 | val_loss=0.07837 | PSNR=24.974 dB | SSIM=0.8765 | MSE=0.005418 | lr=1.00e-04 | 160.7s
+Epoch 014/030 | train_loss=0.07786 | val_loss=0.07421 | PSNR=25.255 dB | SSIM=0.8868 | MSE=0.005082 | lr=1.00e-04 | 160.5s [BEST]
+Epoch 015/030 | train_loss=0.07663 | val_loss=0.07401 | PSNR=25.425 dB | SSIM=0.8866 | MSE=0.005071 | lr=1.00e-04 | 160.5s [BEST]
+Epoch 016/030 | train_loss=0.07622 | val_loss=0.07374 | PSNR=25.341 dB | SSIM=0.8871 | MSE=0.004872 | lr=1.00e-04 | 161.7s
+Epoch 017/030 | train_loss=0.07557 | val_loss=0.07343 | PSNR=25.372 dB | SSIM=0.8891 | MSE=0.004935 | lr=1.00e-04 | 161.8s
+Epoch 018/030 | train_loss=0.07470 | val_loss=0.07719 | PSNR=25.200 dB | SSIM=0.8846 | MSE=0.005681 | lr=1.00e-04 | 161.8s
+Epoch 019/030 | train_loss=0.07455 | val_loss=0.07562 | PSNR=25.079 dB | SSIM=0.8797 | MSE=0.004947 | lr=1.00e-04 | 161.8s
+Epoch 020/030 | train_loss=0.07342 | val_loss=0.08580 | PSNR=23.918 dB | SSIM=0.8601 | MSE=0.005869 | lr=1.00e-04 | 160.3s
+Epoch 021/030 | train_loss=0.07304 | val_loss=0.07136 | PSNR=25.708 dB | SSIM=0.8916 | MSE=0.004863 | lr=1.00e-04 | 165.5s [BEST]
+Epoch 022/030 | train_loss=0.07172 | val_loss=0.07521 | PSNR=25.089 dB | SSIM=0.8851 | MSE=0.004951 | lr=1.00e-04 | 159.3s
+Epoch 023/030 | train_loss=0.07173 | val_loss=0.07143 | PSNR=25.472 dB | SSIM=0.8885 | MSE=0.004450 | lr=1.00e-04 | 158.3s
+Epoch 024/030 | train_loss=0.07067 | val_loss=0.06890 | PSNR=25.965 dB | SSIM=0.8939 | MSE=0.004329 | lr=1.00e-04 | 158.1s [BEST]
