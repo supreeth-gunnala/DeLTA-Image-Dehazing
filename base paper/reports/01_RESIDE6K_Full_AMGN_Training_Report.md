@@ -2,18 +2,18 @@
 
 ## Experiment status
 - Dataset: RESIDE-6K
-- Status: Training was launched with the paper_full protocol. The latest recorded progress in the available project notes is epoch 4; no final completion record or final test metrics are available here.
+- Status: Training is running and has reached epoch 48/300 (Colab Tesla GPU run). Epoch 48 completed all 1,500/1,500 steps. This is an intermediate checkpoint, not a completed experiment.
 
 ## Our reproduction results
-Final PSNR/SSIM: not verified. Do not treat an intermediate training loss as a final benchmark.
+Epoch 48 training log: L1 = 0.0438, total loss = 0.0457, mask loss = 0.0098. Final validation/test PSNR and SSIM are not yet available; these loss values are not benchmark metrics.
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
 | Comparison | Published paper | Our experiment |
 |---|---|---|
-| Dataset / model variant | RESIDE-6K — Published full model: 31.08 dB / 0.977 (Table 1). | The reproduction has no verified final test metrics; comparison gap cannot yet be calculated. |
+| Dataset / model variant | RESIDE-6K — Published full model: 31.08 dB / 0.977 (Table 1). | Training currently at epoch 48/300; final test metrics are pending. |
 
 **Protocol note:** The paper uses 6,000 training pairs and SOTS 1,000 test pairs. Match SOTS/preprocessing before comparison.
 
