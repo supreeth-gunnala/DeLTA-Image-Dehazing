@@ -1,10 +1,11 @@
 # Haze1k Lambda 0.5 — Training Report
 
 ## Experiment configuration
-- Dataset: Haze1k (from experiment context; log protocol: `shared_split`)
-- Loss weight (lambda): 0.5
+- Dataset: Haze1k
+- Protocol: `shared_split`
+- Attention-mask loss weight: `lambda = 0.5`
 - Completed epochs: 300/300
-- Training log: `lambda_0.5.jsonl` (provided separately; not embedded in this report)
+- Source: supplied `lambda_0.5.jsonl` training log
 
 ## Best validation metrics
 | Metric | Value | Epoch |
@@ -12,25 +13,22 @@
 | PSNR | 25.515920 dB | 160 |
 | SSIM | 0.953367 | 160 |
 
-The best PSNR and best SSIM were reached at different epochs; they are reported independently.
+### Metrics at selected epochs
+- Best-PSNR / best-SSIM epoch 160: PSNR 25.515920 dB, SSIM 0.953367.
+- Final epoch 300: PSNR 25.216577 dB, SSIM 0.952341, training total loss 0.025849.
+- Approximate summed runtime: 4.13 hours.
 
-## Validation metrics at best-PSNR epoch
-- PSNR: 25.515920 dB
-- SSIM: 0.953367
+## Base-paper vs. reproduction comparison
+The paper specifies `lambda = 0.2` in its total-loss equation (L1 reconstruction + 0.2 × SmoothL1 attention-mask loss). This experiment tests a larger attention-mask loss weight of `0.5`.
 
-## Validation metrics at best-SSIM epoch
-- SSIM: 0.953367
-- PSNR: 25.515920 dB
+| Comparison item | Published paper | This experiment |
+|---|---|---|
+| Loss weight | 0.2 | 0.5 |
+| Haze1k PSNR / SSIM | Exact Haze1k table value not yet verified | Best validation: 25.515920 dB / 0.953367 |
+| Evaluation split | Must be verified from paper table | shared_split validation |
 
-## Final epoch (300)
-- Validation PSNR: 25.216577 dB
-- Validation SSIM: 0.952341
-- Training total loss: 0.025849
+**Interpretation:** This is a hyperparameter ablation, not a direct reproduction of the paper's default loss setting. A valid numerical comparison requires the paper's Haze1k result and an identical evaluation split. The project's RESIDE-6K reference (31.08 dB / 0.977 SSIM) is from a different dataset/protocol and is not a valid direct comparator.
 
-## Runtime
-- Sum of per-epoch `elapsed_sec` values: approximately 4.13 hours.
-
-## Notes
-- Values above are extracted from the supplied JSONL training log.
-- These are validation metrics. No test-set evaluation metrics are present in this log.
-- The log reports the `shared_split` protocol. Additional dataset split details and hardware are not specified in this log.
+## Limitations
+- The JSONL contains validation metrics only; no test-set metrics are recorded.
+- Paper Haze1k benchmark value and exact evaluation protocol remain to be verified.
