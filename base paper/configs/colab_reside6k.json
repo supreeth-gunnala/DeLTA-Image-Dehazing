@@ -1,0 +1,89 @@
+{
+  "experiment_name": "amgn_runet_reside6k_paper_full",
+  "protocol": "paper_full",
+  "seed": 42,
+  "device": "auto",
+  "model": {
+    "in_channels": 3,
+    "out_channels": 3,
+    "amgn_channels": 32,
+    "amgn_stem_blocks": 3,
+    "ca_reduction_ratio": 8,
+    "ca_activation": "relu",
+    "mspa_activation": "prelu",
+    "mgt_epsilon": 1e-06,
+    "guidance_mode": "predicted",
+    "guidance_blend_weight": 0.5,
+    "runet_channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "msconv_se_reduction": 8,
+    "skfusion_reduction": 8,
+    "use_global_residual": true
+  },
+  "data": {
+    "dataset_name": "RESIDE-6K",
+    "train_hazy_dir": "/content/drive/MyDrive/base paper/RESIDE-6K/train/hazy",
+    "train_clear_dir": "/content/drive/MyDrive/base paper/RESIDE-6K/train/GT",
+    "train_manifest_csv": null,
+    "val_hazy_dir": null,
+    "val_clear_dir": null,
+    "val_manifest_csv": null,
+    "val_split_ratio": 0.0,
+    "test_hazy_dir": "/content/drive/MyDrive/base paper/RESIDE-6K/test/hazy",
+    "test_clear_dir": "/content/drive/MyDrive/base paper/RESIDE-6K/test/GT",
+    "test_manifest_csv": null,
+    "image_size": [
+      400,
+      400
+    ],
+    "random_horizontal_flip": false,
+    "random_vertical_flip": false,
+    "num_workers": 2,
+    "pin_memory": true
+  },
+  "training": {
+    "epochs": 300,
+    "effective_batch_size": 16,
+    "micro_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "amp": true,
+    "grad_clip_norm": null,
+    "optimizer": {
+      "name": "adam",
+      "lr": 0.0001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0.0
+    },
+    "scheduler": {
+      "name": "cosine",
+      "t_max": 300,
+      "eta_min": 1e-06
+    },
+    "loss": {
+      "lambda_mask": 0.2,
+      "mask_warmup_epochs": 0,
+      "mask_warmup_start_weight": 0.0,
+      "smooth_l1_beta": 1.0
+    },
+    "checkpoint_dir": "/content/drive/MyDrive/base paper/checkpoints",
+    "log_dir": "/content/drive/MyDrive/base paper/logs",
+    "log_every_n_steps": 50,
+    "val_every_n_epochs": 1,
+    "save_every_n_epochs": 10
+  },
+  "evaluation": {
+    "output_dir": "/content/drive/MyDrive/base paper/results",
+    "save_images": true,
+    "save_contact_sheets": true,
+    "max_visualizations": 20,
+    "ssim_window_size": 11,
+    "ssim_sigma": 1.5
+  }
+}

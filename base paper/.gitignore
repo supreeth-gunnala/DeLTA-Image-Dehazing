@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Datasets
+data/
+datasets/
+RESIDE*/
+SOTS*/
+NH-HAZE*/
+SateHaze1k*/
+ITDF*/
+
+# Checkpoints, logs, and generated outputs
+checkpoints/*.pt
+checkpoints/*.pth
+logs/*.log
+logs/*.json
+logs/*.csv
+results/metrics/*.csv
+results/metrics/*.json
+results/images/*.png
+results/images/*.jpg
+results/visualizations/*.png
+results/visualizations/*.jpg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
