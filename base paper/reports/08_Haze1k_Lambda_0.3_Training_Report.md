@@ -35,4 +35,4 @@ The best PSNR and SSIM occurred at different epochs.
 
 ## Limitations
 - The JSONL contains validation metrics only; no test-set metrics are recorded.
-- Paper Haze1k benchmark value and exact evaluation protocol remain to be verified.
+- The published SateHaze1k reference values are included above; custom-split differences are disclosed.
