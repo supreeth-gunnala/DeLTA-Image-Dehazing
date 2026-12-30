@@ -5,15 +5,15 @@
 - Status: 300/300 epochs completed (Ganadeep run).
 
 ## Our reproduction results
-Best validation PSNR: 25.606680 dB (epoch 176). Test PSNR: 24.5113 dB and SSIM: approximately 0.9553, as recorded in project notes; confirm from the saved test summary before publication.
+Test result used for the paper comparison: PSNR 24.5113 dB / SSIM approximately 0.9553 (recorded project result; verify exact values from the saved test summary before publication).
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
 | Comparison | Published paper | Our experiment |
 |---|---|---|
-| Dataset / model variant | SateHaze1k — RUNet-only (without AMGN and MSConv): 26.02 dB / 0.970 (Table 2). | Best validation PSNR 25.606680 dB (epoch 176); test PSNR 24.5113 dB / SSIM approximately 0.9553 (project record; confirm saved test summary). |
+| Dataset / model variant | SateHaze1k — RUNet-only (without AMGN and MSConv): 26.02 dB / 0.970 (Table 2). | Test PSNR 24.5113 dB / SSIM approximately 0.9553 (project record; exact saved summary should be checked). |
 
 **Protocol note:** The paper calls this dataset SateHaze1k. Your Haze1k split is 958/105/135, whereas the paper describes 1,000 training and 45 test pairs. These are not like-for-like test results.
 
