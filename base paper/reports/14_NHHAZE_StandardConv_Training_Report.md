@@ -7,7 +7,7 @@
 ## Our reproduction results
 Test mean PSNR: 18.2080 dB; SSIM: 0.6590; MAE: 0.09924; MSE: 0.01654 (n=5). Best validation PSNR: 16.3211 dB; SSIM: 0.5923 (epoch 180).
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
