@@ -18,16 +18,17 @@
 - Final epoch 300: PSNR 25.216577 dB, SSIM 0.952341, training total loss 0.025849.
 - Approximate summed runtime: 4.13 hours.
 
-## Base-paper vs. reproduction comparison
-The paper specifies `lambda = 0.2` in its total-loss equation (L1 reconstruction + 0.2 × SmoothL1 attention-mask loss). This experiment tests a larger attention-mask loss weight of `0.5`.
+## Verified base-paper comparison (uploaded paper PDF)
 
-| Comparison item | Published paper | This experiment |
+**Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
+
+| Comparison | Published paper | Our experiment |
 |---|---|---|
-| Loss weight | 0.2 | 0.5 |
-| Haze1k PSNR / SSIM | Exact Haze1k table value not yet verified | Best validation: 25.515920 dB / 0.953367 |
-| Evaluation split | Must be verified from paper table | shared_split validation |
+| SateHaze1k lambda ablation | λ = 0.5: 27.52 dB PSNR / 0.972 SSIM (Table 3, p. 8). | Best validation PSNR 25.515920 dB / SSIM 0.953367 (epoch 160); validation only. |
 
-**Interpretation:** This is a hyperparameter ablation, not a direct reproduction of the paper's default loss setting. A valid numerical comparison requires the paper's Haze1k result and an identical evaluation split. The project's RESIDE-6K reference (31.08 dB / 0.977 SSIM) is from a different dataset/protocol and is not a valid direct comparator.
+**Protocol note:** This is the lambda=0.5 ablation against the paper's default 0.2. Your custom Haze1k shared_split validation differs from the paper's SateHaze1k 45-image test set.
+
+**Published lambda reference (Table 3):** λ0.0 = 26.68 / 0.972; λ0.1 = 27.27 / 0.971; λ0.2 = 28.70 / 0.976; λ0.3 = 27.61 / 0.975; λ0.5 = 27.52 / 0.972. These are SateHaze1k paper results, not Haze1k custom validation results.
 
 ## Limitations
 - The JSONL contains validation metrics only; no test-set metrics are recorded.
