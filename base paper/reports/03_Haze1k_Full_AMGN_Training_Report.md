@@ -2,10 +2,10 @@
 
 ## Experiment status
 - Dataset: Haze1k
-- Status: Latest recorded progress: epoch 245/300; training was resumed and should not be treated as complete without a newer log.
+- Status: Training completed — 300/300 epochs (completion confirmed by the user on 2026-12-30). The newly uploaded file was a dataset image listing, not a training log.
 
 ## Our reproduction results
-Best validation PSNR recorded: 24.750634 dB; best validation SSIM recorded: 0.915724. Final test metrics not verified.
+Best validation PSNR recorded in the available run history: 24.750634 dB; best validation SSIM: 0.915724. Training is confirmed complete at 300/300 epochs; final test metrics and final-epoch metrics are not yet verified.
 
 ## Basepaper results
 
@@ -13,7 +13,7 @@ Best validation PSNR recorded: 24.750634 dB; best validation SSIM recorded: 0.91
 
 | Comparison | Published paper | Our experiment |
 |---|---|---|
-| Dataset / model variant | SateHaze1k — Complete AMGN-RUNet: 28.70 dB / 0.976 (Table 1). | Best validation PSNR 24.750634 dB / SSIM 0.915724; run last recorded at epoch 245/300; final test metrics unavailable. |
+| Dataset / model variant | SateHaze1k — Complete AMGN-RUNet: 28.70 dB / 0.976 (Table 1). | Best validation PSNR 24.750634 dB / SSIM 0.915724; training completed 300/300 epochs (user-confirmed); final test metrics unavailable. |
 
 **Protocol note:** Your custom Haze1k split differs from the paper's SateHaze1k protocol (paper: 1,000 train / 45 test). Current validation metrics must not be subtracted from paper test metrics.
 
