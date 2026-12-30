@@ -7,7 +7,7 @@
 ## Our reproduction results
 Best validation PSNR recorded: 24.750634 dB; best validation SSIM recorded: 0.915724. Final test metrics not verified.
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
