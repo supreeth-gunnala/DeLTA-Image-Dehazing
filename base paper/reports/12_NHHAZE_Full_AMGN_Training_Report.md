@@ -7,7 +7,7 @@
 ## Our reproduction results
 Test mean PSNR: 17.1912 dB; SSIM: 0.5912; MAE: 0.1102; MSE: 0.02078 (n=5).
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
