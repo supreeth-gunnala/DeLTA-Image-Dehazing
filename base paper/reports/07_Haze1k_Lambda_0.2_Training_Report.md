@@ -1,10 +1,11 @@
 # Haze1k Lambda 0.2 — Training Report
 
 ## Experiment configuration
-- Dataset: Haze1k (from experiment context; log protocol: `shared_split`)
-- Loss weight (lambda): 0.2
+- Dataset: Haze1k
+- Protocol: `shared_split`
+- Attention-mask loss weight: `lambda = 0.2` (paper default)
 - Completed epochs: 300/300
-- Training log: `lambda_0.2.jsonl` (provided separately; not embedded in this report)
+- Source: supplied `lambda_0.2.jsonl` training log
 
 ## Best validation metrics
 | Metric | Value | Epoch |
@@ -12,25 +13,26 @@
 | PSNR | 25.551164 dB | 293 |
 | SSIM | 0.954103 | 224 |
 
-The best PSNR and best SSIM were reached at different epochs; they are reported independently.
+The best PSNR and SSIM occurred at different epochs.
 
-## Validation metrics at best-PSNR epoch
-- PSNR: 25.551164 dB
-- SSIM: 0.953965
+### Metrics at selected epochs
+- Best-PSNR epoch 293: PSNR 25.551164 dB, SSIM 0.953965.
+- Best-SSIM epoch 224: SSIM 0.954103, PSNR 25.387517 dB.
+- Final epoch 300: PSNR 25.413160 dB, SSIM 0.953230, training total loss 0.024962.
+- Approximate summed runtime: 4.08 hours.
 
-## Validation metrics at best-SSIM epoch
-- SSIM: 0.954103
-- PSNR: 25.387517 dB
+## Base-paper vs. reproduction comparison
+The paper specifies `lambda = 0.2` in its total-loss equation (L1 reconstruction + 0.2 × SmoothL1 attention-mask loss). This experiment uses the same stated loss weight, but that alone does not establish an exact reproduction: model implementation details, dataset preprocessing, training split, and evaluation protocol must also match.
 
-## Final epoch (300)
-- Validation PSNR: 25.413160 dB
-- Validation SSIM: 0.953230
-- Training total loss: 0.024962
+| Comparison item | Published paper | This reproduction |
+|---|---|---|
+| Loss weight | 0.2 | 0.2 |
+| Haze1k PSNR / SSIM | Exact Haze1k table value not yet verified | Best validation: 25.551164 dB / 0.954103 |
+| Evaluation split | Must be verified from paper table | shared_split validation |
 
-## Runtime
-- Sum of per-epoch `elapsed_sec` values: approximately 4.08 hours.
+**Interpretation:** The reported result is our Haze1k validation result. It is not yet a like-for-like numerical comparison with the published paper because the paper's Haze1k table value and exact split have not been verified. The paper's RESIDE-6K reference (31.08 dB / 0.977 SSIM, recorded in the project README) is a different dataset/protocol and must not be used as the comparator here.
 
-## Notes
-- Values above are extracted from the supplied JSONL training log.
-- These are validation metrics. No test-set evaluation metrics are present in this log.
-- The log reports the `shared_split` protocol. Additional dataset split details and hardware are not specified in this log.
+## Limitations
+- The JSONL contains validation metrics only; no test-set metrics are recorded.
+- Matching `lambda` does not prove matching implementation or protocol.
+- Paper Haze1k benchmark value remains to be checked against the full paper table.
