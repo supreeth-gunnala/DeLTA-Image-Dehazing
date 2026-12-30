@@ -7,7 +7,7 @@
 ## Our reproduction results
 Same run as report 04: test PSNR 21.7657388 dB / SSIM 0.8756052 on 135 test images using checkpoint epoch 152. See report 04 for the full MAE/MSE summary.
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
