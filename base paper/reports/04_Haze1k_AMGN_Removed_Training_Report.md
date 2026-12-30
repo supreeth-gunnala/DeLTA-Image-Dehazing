@@ -7,7 +7,7 @@
 ## Our reproduction results
 Test set (135 images, checkpoint epoch 152, CPU): PSNR 21.7657388 dB / SSIM 0.8756052 / MAE 0.0642482 / MSE 0.0077039. Saved to `results/test_best_psnr_cpu`.\n\nFinal-epoch validation: PSNR 24.6825 dB / SSIM 0.9426. Best validation PSNR: 25.068554 dB (epoch 152). Checkpoint metadata SSIM: 0.9453558; a training-log note records 0.947844, so best SSIM remains unresolved.
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
