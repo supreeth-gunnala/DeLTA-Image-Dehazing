@@ -36,3 +36,16 @@ The paper specifies `lambda = 0.2` in its total-loss equation (L1 reconstruction
 - The JSONL contains validation metrics only; no test-set metrics are recorded.
 - Matching `lambda` does not prove matching implementation or protocol.
 - Paper Haze1k benchmark value remains to be checked against the full paper table.
+
+## Verified base-paper comparison (uploaded paper PDF)
+
+**Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
+
+| Comparison | Published paper | Our experiment |
+|---|---|---|
+| SateHaze1k lambda ablation | λ = 0.2: 28.70 dB PSNR / 0.976 SSIM (Table 3, p. 8). | Best validation PSNR 25.551164 dB (epoch 293); best SSIM 0.954103 (epoch 224); validation only. |
+
+**Protocol note:** This uses the paper's default lambda=0.2. Matching the loss weight does not make the custom Haze1k shared_split validation directly comparable with the paper's SateHaze1k 45-image test set.
+
+**Published lambda reference (Table 3):** λ0.0 = 26.68 / 0.972; λ0.1 = 27.27 / 0.971; λ0.2 = 28.70 / 0.976; λ0.3 = 27.61 / 0.975; λ0.5 = 27.52 / 0.972. These are SateHaze1k paper results, not Haze1k custom validation results.
+
