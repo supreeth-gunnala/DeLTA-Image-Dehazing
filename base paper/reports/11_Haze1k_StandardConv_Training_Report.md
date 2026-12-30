@@ -2,18 +2,18 @@
 
 ## Experiment status
 - Dataset: Haze1k
-- Status: Run did not complete successfully. Training failed because a target image was missing: Haze1k_thick/dataset/train/target/150-targets.png.
+- Status: Training is currently running again, according to the latest user update. Final epoch and metrics have not yet been supplied.
 
 ## Our reproduction results
-No valid final validation/test PSNR or SSIM available.
+No verified final validation/test PSNR or SSIM available yet; training is still running.
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
 | Comparison | Published paper | Our experiment |
 |---|---|---|
-| Dataset / model variant | SateHaze1k — The paper's closest structural ablation is RUNet + AMGN without MSConv: 26.86 dB / 0.971 (Table 2). | Run failed due to missing target image; no valid final metrics. |
+| Dataset / model variant | SateHaze1k — The paper's closest structural ablation is RUNet + AMGN without MSConv: 26.86 dB / 0.971 (Table 2). | Training is still running; final metrics pending. |
 
 **Protocol note:** The paper's w/o MSConv variant is not necessarily identical to your StandardConv implementation; treat this as architectural context, not a direct numerical match.
 
