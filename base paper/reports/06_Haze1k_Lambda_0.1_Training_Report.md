@@ -21,7 +21,7 @@ The best PSNR and SSIM occurred at different epochs.
 - Final epoch 300: PSNR 25.332063 dB, SSIM 0.952521, training total loss 0.024595.
 - Approximate summed runtime: 4.19 hours.
 
-## Verified base-paper comparison (uploaded paper PDF)
+## Basepaper results
 
 **Source:** Jin et al., *AMGN-RUNet: A multi-scale attention guided U-Net for non-homogeneous image dehazing*, Journal of Visual Communication and Image Representation 119 (2026), article 104889, DOI: [10.1016/j.jvcir.2026.104889](https://doi.org/10.1016/j.jvcir.2026.104889).
 
