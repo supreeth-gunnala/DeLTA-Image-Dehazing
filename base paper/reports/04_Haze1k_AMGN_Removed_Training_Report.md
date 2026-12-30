@@ -5,7 +5,7 @@
 - Status: 300/300 epochs completed; test evaluation also completed (135/135 images).
 
 ## Our reproduction results
-Test set (135 images, checkpoint epoch 152, CPU): PSNR 21.7657388 dB / SSIM 0.8756052 / MAE 0.0642482 / MSE 0.0077039. Saved to `results/test_best_psnr_cpu`.\n\nFinal-epoch validation: PSNR 24.6825 dB / SSIM 0.9426. Best validation PSNR: 25.068554 dB (epoch 152). Checkpoint metadata SSIM: 0.9453558; a training-log note records 0.947844, so best SSIM remains unresolved. Test evaluation completed on CPU: PSNR 21.76573879631075, SSIM 0.8756052361594306, MAE 0.06424823786925386, MSE 0.007703879223791538 over 135 images using checkpoint epoch 152. Saved under `results/test_best_psnr_cpu` (`summary.json`, `per_image_metrics.csv`).
+Test set (135 images, checkpoint epoch 152, CPU): PSNR 21.7657388 dB / SSIM 0.8756052 / MAE 0.0642482 / MSE 0.0077039. Saved to `results/test_best_psnr_cpu`.\n\nFinal-epoch validation: PSNR 24.6825 dB / SSIM 0.9426. Best validation PSNR: 25.068554 dB (epoch 152). Checkpoint metadata SSIM: 0.9453558; a training-log note records 0.947844, so best SSIM remains unresolved.
 
 ## Verified base-paper comparison (uploaded paper PDF)
 
